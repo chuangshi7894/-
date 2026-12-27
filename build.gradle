@@ -1,0 +1,38 @@
+plugins {
+    id "java-library"
+    id "net.neoforged.moddev" version "2.0.123"
+}
+
+version = "1.0.0"
+group = "com.example.neomcplus"
+
+base {
+    archivesName = "neomc-plus"
+}
+
+java {
+    toolchain.languageVersion = JavaLanguageVersion.of(25)
+}
+
+neoForge {
+    version = "26.2.1-beta"
+
+    runs {
+        client {
+            workingDirectory = file("run")
+        }
+        server {
+            workingDirectory = file("run")
+        }
+    }
+
+    mods {
+        neomcplus {
+            sourceSet(sourceSets.main)
+        }
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = "UTF-8"
+}

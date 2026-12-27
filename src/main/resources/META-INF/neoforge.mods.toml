@@ -1,0 +1,18 @@
+modLoader = "javafml"
+loaderVersion = "[1,)"
+license = "MIT"
+
+[[mods]]
+modId = "neomcplus"
+version = "1.0.0"
+displayName = "NeoMC Plus"
+description = '''
+Installs a bundled resource pack and Iris shader pack on first launch.
+'''
+
+[[dependencies.neomcplus]]
+modId = "neoforge"
+type = "required"
+versionRange = "[26.2.1-beta,)"
+ordering = "NONE"
+side = "BOTH"
